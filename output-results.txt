@@ -1,0 +1,27 @@
+Python isinstance() - Execution Results
+
+1. Integer
+age is a integer
+
+2. Float
+cgpa is a float
+
+3. String
+name is a string
+
+4. Boolean
+is_active is a boolean
+
+5. List
+numbers is a list
+
+6. Tuple
+num is a tuple
+
+7. Set
+unique_numbers is a set
+
+8. Dictionary
+student is a dictionary
+
+Execution Status: All 8 programs executed successfully.
